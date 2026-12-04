@@ -17,5 +17,9 @@ module AOC2026
     def part1
       @ids.tally.sort_by { |_, v| -v }.first(3).map(&:first).reduce(:*)
     end
+
+    def part2
+      @ids.tally.sort_by { |_, v| -v }.last(3).map(&:first).reduce(:*)
+    end
   end
 end

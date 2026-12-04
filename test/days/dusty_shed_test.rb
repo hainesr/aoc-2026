@@ -52,4 +52,10 @@ class AOC2026::DustyShedTest < Minitest::Test
 
     assert_equal(186_276, @ds.part1)
   end
+
+  def test_part2
+    @ds.setup(IDS)
+
+    assert_equal(193_050, @ds.part2)
+  end
 end
