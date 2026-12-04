@@ -16,7 +16,8 @@ module AOC2026
 
   DAY_MAP = [
     'there_is_no_day_zero', # Day 0
-    'dusty_shed'
+    'dusty_shed',
+    'fulminating_farmland'
   ].freeze
 
   def self.class_from_day(day)
