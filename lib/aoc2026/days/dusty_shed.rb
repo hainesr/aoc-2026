@@ -11,15 +11,15 @@ require_relative '../../aoc2026'
 module AOC2026
   class DustyShed < Day
     def setup(input = read_input_file.chomp)
-      @ids = input.lines.map(&:to_i)
+      @ids = input.lines.map(&:to_i).tally.sort_by { |_, v| -v }
     end
 
     def part1
-      @ids.tally.sort_by { |_, v| -v }.first(3).map(&:first).reduce(:*)
+      @ids.first(3).map(&:first).reduce(:*)
     end
 
     def part2
-      @ids.tally.sort_by { |_, v| -v }.last(3).map(&:first).reduce(:*)
+      @ids.last(3).map(&:first).reduce(:*)
     end
   end
 end

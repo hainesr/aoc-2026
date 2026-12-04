@@ -41,10 +41,7 @@ class AOC2026::DustyShedTest < Minitest::Test
   def test_setup
     @ds.setup(IDS)
 
-    assert_equal(
-      [57, 57, 55, 57, 76, 78, 57, 45, 43, 78, 43, 76, 43, 78, 57, 45, 57, 76, 43, 43, 76],
-      @ds.instance_variable_get(:@ids)
-    )
+    assert_equal([[57, 6], [43, 5], [76, 4], [78, 3], [45, 2], [55, 1]], @ds.instance_variable_get(:@ids))
   end
 
   def test_part1
