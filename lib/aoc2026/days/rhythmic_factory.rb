@@ -29,6 +29,25 @@ module AOC2026
       end.uniq.sum
     end
 
+    def part2
+      nums_found = Array.new(10_000, false)
+      button_nums = 0.upto(@buttons.length - 1).to_a
+      search_queue = [0]
+
+      until search_queue.empty?
+        num = search_queue.shift
+        next if nums_found[num]
+
+        nums_found[num] = true
+        button_nums.each do |button_num|
+          new_num = push_button(num, button_num)
+          search_queue << new_num if new_num <= 9999 && !nums_found[new_num]
+        end
+      end
+
+      nums_found.map.with_index { |found, num| found ? num : 0 }.sum
+    end
+
     def push_button(number, button_num)
       button = @buttons[button_num]
       OPS[button.first].call(number, *button[2..])

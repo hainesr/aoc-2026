@@ -73,4 +73,10 @@ class AOC2026::RhythmicFactoryTest < Minitest::Test
 
     assert_equal(4268, @rf.part1)
   end
+
+  def test_part2
+    @rf.setup(BUTTONS)
+
+    assert_equal(35_332_647, @rf.part2)
+  end
 end
