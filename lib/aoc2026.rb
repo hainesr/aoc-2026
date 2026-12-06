@@ -19,7 +19,7 @@ module AOC2026
     'dusty_shed',
     'fulminating_farmland',
     nil,
-    nil,
+    'perilous_pier',
     'rhythmic_factory'      # Day 5
   ].freeze
 
