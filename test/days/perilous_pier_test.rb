@@ -19,6 +19,23 @@ class AOC2026::PerilousPierTest < Minitest::Test
     ???
   END_INPUT
 
+  INPUT2 = <<~END_INPUT2
+    rro??
+    ?g
+    ?g???
+    ??r?????
+    ??g?
+    ??
+    yy?v?o
+    ???v
+    b?g??
+    ?y??v?or
+    ????r?o
+    ??
+    ?????
+    ?r??v?r
+  END_INPUT2
+
   def setup
     @pp = AOC2026::PerilousPier.new
   end
@@ -77,8 +94,7 @@ class AOC2026::PerilousPierTest < Minitest::Test
   end
 
   def test_part2
-    skip 'Part 2 works with real data, but not with the test data for some reason.'
-    @pp.setup(INPUT)
+    @pp.setup(INPUT2)
 
     assert_equal(16, @pp.part2)
   end
