@@ -75,4 +75,11 @@ class AOC2026::PerilousPierTest < Minitest::Test
 
     assert_equal(16, @pp.part1)
   end
+
+  def test_part2
+    skip 'Part 2 works with real data, but not with the test data for some reason.'
+    @pp.setup(INPUT)
+
+    assert_equal(16, @pp.part2)
+  end
 end

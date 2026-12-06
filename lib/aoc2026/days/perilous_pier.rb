@@ -18,6 +18,10 @@ module AOC2026
       @barcodes.sum { |barcode| minimum_pattern_length(barcode) }
     end
 
+    def part2
+      minimum_pattern_length(@barcodes.flatten)
+    end
+
     def minimum_pattern_length(barcode)
       1.upto(barcode.length).find { |length| pattern_length?(barcode, length) }
     end
